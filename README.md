@@ -12,6 +12,7 @@ attestation shows it was built by that project's own release pipeline.
 |---|---|---|---|
 | `/public` | `common` | public | SmoothKernel: per-build `linux-image-*-smoothkernel` / `linux-headers-*-smoothkernel`, the `linux-image-smoothkernel` / `linux-headers-smoothkernel` metapackages, `linux-libc-dev`, OpenZFS |
 | `/public` | `smoothnas` | public | SmoothNAS |
+| `/public` | `smoothllm` | public | SmoothLLM |
 | `/smoothrouter` | `smoothrouter` | per-user credential | SmoothRouter |
 
 Every `Release` file carries `Origin: RakuenSoftware`, is signed with the

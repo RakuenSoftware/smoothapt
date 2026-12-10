@@ -22,3 +22,4 @@ RakuenSoftware/smoothkernel   public        common        release.yml  attestati
 RakuenSoftware/smoothrouter   smoothrouter  smoothrouter  release.yml  actions-upload
 RakuenSoftware/smoothfs       public        smoothnas     release-please.yml  attestation
 RakuenSoftware/smoothnas      public        smoothnas     release.yml  attestation  stable
+RakuenSoftware/smoothllm      public        smoothllm     release.yml  attestation
